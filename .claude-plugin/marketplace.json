@@ -1,0 +1,14 @@
+{
+  "name": "natural-prose",
+  "description": "The natural-prose skill for Claude Code.",
+  "owner": {
+    "name": "Osvaldo Santana Neto"
+  },
+  "plugins": [
+    {
+      "name": "natural-prose",
+      "source": "./",
+      "description": "Write and revise prose a person will sign without the tells of machine-generated text."
+    }
+  ]
+}

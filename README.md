@@ -6,17 +6,24 @@ It lists fifteen patterns that language models overuse, why each one reads as ge
 
 ## Install
 
-Clone it into your Claude Code skills directory:
+In Claude Code, install it as a plugin:
 
-```bash
-git clone https://github.com/osantana/natural-prose.git ~/.claude/skills/natural-prose
+```
+/plugin install natural-prose --marketplace osantana/natural-prose
 ```
 
-On claude.ai, zip the folder and upload it under Settings > Capabilities > Skills.
+On older Claude Code versions, add the marketplace first:
+
+```
+/plugin marketplace add osantana/natural-prose
+/plugin install natural-prose@natural-prose
+```
+
+On claude.ai, zip the `skills/natural-prose` folder and upload it under Settings > Capabilities > Skills.
 
 ## Use
 
-Claude loads the skill on its own when you ask it to draft or edit text in your voice, or when you say a text "sounds like AI". You can also call it directly with `/natural-prose`.
+Claude loads the skill on its own when you ask it to draft or edit text in your voice, or when you say a text "sounds like AI". You can also call it directly with `/natural-prose:natural-prose`.
 
 ## Contributing
 

@@ -1,0 +1,11 @@
+{
+  "name": "natural-prose",
+  "version": "1.0.0",
+  "description": "Write and revise prose a person will sign without the tells of machine-generated text.",
+  "author": {
+    "name": "Osvaldo Santana Neto"
+  },
+  "homepage": "https://github.com/osantana/natural-prose",
+  "repository": "https://github.com/osantana/natural-prose",
+  "license": "MIT"
+}
