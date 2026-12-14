@@ -1,0 +1,135 @@
+---
+name: natural-prose
+description: Write and revise prose that a person will sign (blog posts, book chapters, prefaces, newsletters, talks, long emails, docs meant for humans) without the tells of machine-generated text. Use it whenever drafting or editing text in the author's own voice, whenever the user says a text "sounds like AI", asks to "make it natural", "humanize", "remove AI vibes", or asks for a review of writing style. Works in any language; the patterns are listed for pt-BR and English and transfer to others.
+---
+
+# Natural prose
+
+Readers spot machine-written text in seconds, and once they do they stop trusting the author. The tells are not grammar errors. They are rhetorical reflexes that language models overuse: symmetry instead of information, rhythm instead of reasoning, a catalog of transitions that nobody says out loud. None of them is wrong on its own. Packed together, paragraph after paragraph, they read as generated.
+
+This skill is a checklist to run over any text that a person will publish under their name. It applies when writing from scratch and when editing someone else's draft, including the user's own.
+
+## Workflow
+
+1. **Read the author first.** Before drafting, read two or three texts the author already published (earlier chapters, old posts, the rest of the document). Note their register: how they address the reader, how long their paragraphs run, how they joke, which words they never use. Match that. The goal is their voice, not a neutral "clean" voice.
+2. **Draft for information.** Every sentence should tell the reader something they did not know a sentence ago: a fact, a cause, a detail, a story. If a sentence exists only for rhythm or emphasis, it is a candidate for deletion.
+3. **Hunt the tells.** Reread the draft with the list below open. Grep for the fixed phrases; read for the structural ones.
+4. **Fix by adding substance, not by rephrasing the tic.** A punchline replaced by another punchline is still a punchline. Replace it with the context, the example or the plain statement that the punchline was hiding.
+5. **Never invent the substance.** Tells 3 and 13 are fixed with real details, and only the author has them. Do not make up an anecdote, a date, a number or a scenario to fill the hole. Leave a visible placeholder (`[qual projeto? quando?]`) or ask, and say in your notes which details are missing. An invented detail in a signed text is worse than the tell it replaced.
+6. **Keep the author's own oddities.** Typos aside, an author's idiosyncratic phrasing, running jokes and sentence fragments are what make the text theirs. Do not sand them off.
+
+## The tells
+
+Each entry gives the pattern, why it reads as generated, and what to do instead. Examples in pt-BR and English; the same patterns show up in Spanish, French, Italian and most other languages.
+
+### 1. The "not X, but Y" contrast
+
+> pt-BR: "Não é sobre velocidade, é sobre confiança." / "Não só X, mas também Y."
+> en: "It's not a game, it's infrastructure." / "This isn't about speed. It's about trust."
+
+A negated strawman followed by the real claim. Models reach for it several times per page. Readers notice because nobody was arguing X. Fix: state Y and explain it. If the contrast with X matters, show where X came from.
+
+### 2. Counting parallelism as a punchline
+
+> pt-BR: "Três profissões, três salários." / "Dois trabalhos, um salário."
+> en: "Three jobs, three paychecks." / "Two roles, one salary."
+
+Number symmetry standing in for an explanation. It sounds clever and tells the reader nothing about how things actually worked. Fix: give the context. "Computers were expensive, so a company had one. Data was written on paper during the day and typed in at night by the keypunch operator, while the programmer built what the systems analyst had specified." Longer, and the reader now knows something.
+
+### 3. The false epiphany
+
+> pt-BR: "Foi aí que caiu a ficha." / "E então eu percebi que..." / "Três anos depois, eu ainda não tinha respondido a pergunta."
+> en: "And then it hit me." / "That's when I realized." / "A few weeks ago it dawned on me: three years in, I still hadn't answered the question."
+
+A manufactured moment of realization, often with an invented time frame, used to pivot the text. Real realizations are rare and specific. Fix: if there was a real moment, tell what happened in it (where, who, what was said). If not, make the transition with the idea itself.
+
+### 4. Thesis plus rhetorical question bookends
+
+> pt-BR: "Eu montei tudo isso por um motivo. [...] Será que dá para parecer real?"
+> en: "I built this setup for one reason. [...] Can it feel real?"
+
+A paragraph that opens with a declaration and closes with a question the next paragraph will answer. Once per essay is a device; every paragraph is a template. Fix: answer the question in the same paragraph, or drop it.
+
+### 5. Triads for rhythm
+
+> pt-BR: "Rápido, barato e sem reclamar." / "Pessoas, regras, dinheiro."
+> en: "Fast, cheap, and tireless." / "Braking points, weight transfer, and the moment the tires let go."
+
+Lists of exactly three, with the last item rounded off for cadence. One per page passes. Several per paragraph read as generated, especially when the third item is vaguer than the first two. Fix: list what is actually there, two items or five, and stop when the list is complete.
+
+### 6. Hollow emphasis and false candor
+
+> pt-BR: "honestamente", "na verdade", "sinceramente", "o que é interessante é que", "isso é importante", "e aqui está o ponto", "o que importa é", "vamos ser francos"
+> en: "honestly", "actually", "to be fair", "here's the thing", "here's what's interesting", "this matters", "what's important is", "let's be real"
+
+Words that promise emphasis or candor and deliver neither. "Honestly" implies the rest was not. "Here's what's interesting" tells the reader to find it interesting instead of making it so. Fix: delete the phrase. If the sentence then falls flat, the problem was the sentence.
+
+### 7. Sentence-initial "Because" fragments
+
+> pt-BR: "Porque no fim das contas, é isso que importa."
+> en: "Because at the end of the day, that's what counts."
+
+A fragment opening with a causal conjunction, used for gravity. Fix: attach it to the sentence it explains, or drop the "because".
+
+### 8. Dictionary-correct, register-wrong words
+
+> pt-BR: "infraestrutura" for a hobby setup, "percepção", "limiar", "robusto", "alavancar", "elevar", "navegar (um cenário)", "mergulhar em", "crucial", "fundamental", "é essencial"
+> en: "infrastructure" for a sim rig, "trust" for a simulator's accuracy, "threshold", "perception", "leverage", "elevate", "navigate", "delve", "landscape", "tapestry", "crucial", "robust", "seamless"
+
+Technically defensible words that a person would not pick for that subject. This is the uncanny valley of vocabulary: the reader cannot say what is wrong, only that nobody talks like that. Fix: use the word the author would use at a bar. "Accuracy", not "trust". "Setup", not "infrastructure".
+
+### 9. Non-sequitur connectors
+
+> pt-BR: "E eu entendo isso." / "E foi isso que me parou." / "E é aí que a coisa muda."
+> en: "And I get that." / "And that's what stopped me." / "That's where it changes."
+
+Short sentences that gesture at a transition without connecting anything. They come from autocomplete momentum: the model prepares a turn and repeats the previous idea instead. Fix: delete, or write the actual link between the two ideas.
+
+### 10. Hedged confidence
+
+> pt-BR: "Eu acho que é para isso que serve." / "Talvez seja possível dizer que..."
+> en: "I think that's what it's for." / "It could be argued that..."
+
+Hedges where the author knows the answer. Fix: state it. Keep hedges only where the uncertainty is real, and then say what is uncertain.
+
+### 11. Tidy closings
+
+> pt-BR: "Em resumo...", "No fim das contas...", "Fica a reflexão.", a closing list of three questions.
+> en: "In the end...", "At the end of the day...", "Food for thought.", "So ask yourself: ..."
+
+A summary or a moral the reader did not need. Fix: end on the last thing worth saying. An essay can stop.
+
+### 12. Punctuation reflexes
+
+Em dashes (—) in pairs for asides and semicolons for joining clauses are the most common typographic tells, because models use them far more than most writers. In pt-BR the user's rule is no em dash at all and almost no semicolon. In other languages, follow the author: if their earlier texts do not use them, do not introduce them. Use commas, parentheses or a new sentence.
+
+### 13. Generic where specific would do
+
+> pt-BR: "Muitas pessoas têm dificuldade com isso."
+> en: "Many people struggle with this."
+
+Claims with no who, when or where. A language model has no experiences, so it generalizes. The author does have them. Fix: name the person, the project, the year, the number. "Two of the five people I onboarded last year asked me this in the first week."
+
+### 14. Calques from English
+
+> pt-BR: "regenerada" (regenerated) for "gerada de novo", "endereçar um problema" (address) for "tratar", "suportar" (support) for "aceitar" or "dar suporte a", "assumir" (assume) for "supor", "eventualmente" (eventually) for "no fim" or "uma hora", "realizar" (realize) for "perceber", "aplicar para a vaga" (apply) for "se candidatar", "performar", "deletar", "customizar", "escalar o time" (scale), "em cima de" (on top of) for "sobre" or "além de", "legendário" (legendary) for "lendário"
+> es, fr, it: the same mechanism, "eventualmente", "asumir", "soportar", "aplicar a un puesto"
+
+Models think in English and translate on the way out, so a word that exists in both languages gets the English meaning, or an English verb gets a local ending. Native readers feel it as a stiff register before they can name it. Fix: ask what the author would say to a colleague. Loanwords the author already uses on purpose ("deploy", "commit", "code review") are their voice and stay.
+
+### 15. Stacking
+
+Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
+
+## What this skill is not
+
+It is not a style guide toward plainness. Long sentences, jokes, digressions, slang and strong opinions are fine when they are the author's. Cutting a tell should never cut the author's personality with it. When in doubt, keep the author's sentence and flag it instead of rewriting.
+
+## Quick grep list
+
+Run these over the draft before handing it back. Each hit is a candidate, not a verdict.
+
+```
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "—" | ";"
+```
