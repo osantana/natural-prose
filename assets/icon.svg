@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
-  <rect width="1024" height="1024" rx="224" fill="#F4EFE6"/>
-  <path fill="#1F1D1A" d="M560 230 H716 V810 H660 V286 H616 V810 H560 V570 H480 A170 170 0 0 1 480 230 Z"/>
+  <defs>
+    <pattern id="dots" width="36" height="36" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <circle cx="18" cy="18" r="7" fill="#F2A900"/>
+    </pattern>
+    <g id="bubble">
+      <ellipse cx="512" cy="450" rx="330" ry="260"/>
+      <path d="M320 600 L250 850 L480 662 Z"/>
+    </g>
+  </defs>
+  <rect width="1024" height="1024" rx="224" fill="#FFD23F"/>
+  <rect width="1024" height="1024" rx="224" fill="url(#dots)" opacity="0.55"/>
+  <use href="#bubble" transform="translate(26 26)" fill="#1F1D1A" stroke="#1F1D1A" stroke-width="32" stroke-linejoin="round"/>
+  <use href="#bubble" fill="#FFFFFF" stroke="#1F1D1A" stroke-width="32" stroke-linejoin="round"/>
+  <use href="#bubble" fill="#FFFFFF"/>
+  <path fill="#1F1D1A" transform="translate(229.85 164) scale(0.55)" d="M560 230 H716 V810 H660 V286 H616 V810 H560 V570 H480 A170 170 0 0 1 480 230 Z"/>
 </svg>
