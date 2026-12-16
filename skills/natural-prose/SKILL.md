@@ -119,10 +119,10 @@ Models think in English and translate on the way out, so a word that exists in b
 
 ### 15. A condition declared to be its outcome
 
-> pt-BR: "Um segredo inexistente é um erro." / "Dado ausente é falha." / "Timeout é retry."
-> en: "A secret that does not exist is an error." / "Missing data is a failure." / "An expired token is a 401."
+> pt-BR: "Um segredo inexistente é um erro." / "Um timeout é um retry." / "Registro duplicado é no-op." / "Lista vazia é 200, não 404." / "Campo vazio é o valor padrão."
+> en: "A secret that does not exist is an error." / "A timeout is a retry." / "A duplicate request is a no-op." / "An expired token is a 401." / "An empty field is the default."
 
-A cause and its effect joined by "is", as if they were the same thing. A missing secret is not an error: asking for one makes the code raise an error. The copula hides the "if", the "then" and whoever acts, so the reader has to rebuild all three. Fix: write it as a condition, and name the actor when there is one. "If the secret does not exist, an error is raised." Better: "If the requested secret does not exist, the function raises an error."
+A cause and its effect joined by "is", as if they were the same thing. A missing secret is not an error: asking for one makes the code raise an error. The copula hides the "if", the "then" and whoever acts, so the reader has to rebuild all three. The outcome noun changes from sentence to sentence, so do not look for particular words. Read for the shape: a noun phrase that describes a situation, then "is", then what happens next. Fix: write it as a condition, and name the actor when there is one. "If the secret does not exist, an error is raised." Better: "If the requested secret does not exist, the function raises an error."
 
 ### 16. Elliptical "and so is" echoes
 
@@ -144,6 +144,6 @@ It is not a style guide toward plainness. Long sentences, jokes, digressions, sl
 Run these over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
-pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um|uma) (erro|falha)" | "e o mesmo vale para" | "assim como (um|uma) " | "—" | ";"
-en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is an? (error|failure)" | "and so (is|are|does|do) " | "as (does|do) " | "—" | ";"
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um|uma|o|a) (erro|falha|retry|no-op|padrão)" | "e o mesmo vale para" | "assim como (um|uma) " | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an?|the) (error|failure|retry|no-op|default)" | "and so (is|are|does|do) " | "as (does|do) " | "—" | ";"
 ```
