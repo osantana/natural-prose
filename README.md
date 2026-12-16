@@ -2,7 +2,7 @@
 
 A [Claude](https://claude.com) skill for writing and revising prose that a person will sign (blog posts, book chapters, newsletters, talks, long emails) without the tells of machine-generated text.
 
-It lists sixteen patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
+It lists seventeen patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
 
 ## Install
 

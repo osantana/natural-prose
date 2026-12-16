@@ -117,14 +117,21 @@ Claims with no who, when or where. A language model has no experiences, so it ge
 
 Models think in English and translate on the way out, so a word that exists in both languages gets the English meaning, or an English verb gets a local ending. Native readers feel it as a stiff register before they can name it. Fix: ask what the author would say to a colleague. Loanwords the author already uses on purpose ("deploy", "commit", "code review") are their voice and stay.
 
-### 15. Situations as subjects, with no one acting
+### 15. A condition declared to be its outcome
 
-> pt-BR: "Um segredo inexistente é um erro, e o mesmo vale para uma credencial rejeitada." / "Dado ausente é falha."
-> en: "A secret that does not exist is an error, and so is a rejected credential." / "Missing data is a failure."
+> pt-BR: "Um segredo inexistente é um erro." / "Dado ausente é falha." / "Timeout é retry."
+> en: "A secret that does not exist is an error." / "Missing data is a failure." / "An expired token is a 401."
 
-A condition is turned into a noun phrase and declared to be the outcome, often with "and so is" or "e o mesmo vale para" tacking on a second case as an elliptical echo. Nobody does anything in these sentences: the function that raises the error, the user who asked for the secret, the server that rejected the credential are all gone. It reads like an aphorism where the reader needed an instruction, and they have to rebuild the actor and the condition themselves. Fix: put the actor and the verb back, and write the condition as a condition. "The function raises an error if the secret does not exist or the credential is rejected."
+A cause and its effect joined by "is", as if they were the same thing. A missing secret is not an error: asking for one makes the code raise an error. The copula hides the "if", the "then" and whoever acts, so the reader has to rebuild all three. Fix: write it as a condition, and name the actor when there is one. "If the secret does not exist, an error is raised." Better: "If the requested secret does not exist, the function raises an error."
 
-### 16. Stacking
+### 16. Elliptical "and so is" echoes
+
+> pt-BR: "..., e o mesmo vale para uma credencial rejeitada." / "..., assim como uma credencial rejeitada."
+> en: "..., and so is a rejected credential." / "..., as does a rejected credential."
+
+A second case bolted onto the end of a sentence as a short echo of the first, for cadence. The reader has to copy the verb and the complement from the first clause to make sense of it, and the two cases end up in two different grammatical shapes. Fix: put both cases in the same condition. "If the secret does not exist or the credential is rejected, the function raises an error."
+
+### 17. Stacking
 
 Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
 
@@ -137,6 +144,6 @@ It is not a style guide toward plainness. Long sentences, jokes, digressions, sl
 Run these over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
-pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "e o mesmo vale para" | "—" | ";"
-en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "and so (is|are|does|do) " | "—" | ";"
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um|uma) (erro|falha)" | "e o mesmo vale para" | "assim como (um|uma) " | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is an? (error|failure)" | "and so (is|are|does|do) " | "as (does|do) " | "—" | ";"
 ```
