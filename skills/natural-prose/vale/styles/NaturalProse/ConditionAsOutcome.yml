@@ -1,0 +1,8 @@
+extends: existence
+message: "Tell 15 (condition declared to be its outcome): write it as a condition and name the actor. '%s'"
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\bé (?:um |uma |o |a )?(?:valor )?(?:erro|falha|retry|no-op|padrão|[0-9]{3})\b'
+  - '\bis (?:an? |the )?(?:error|failure|retry|no-op|default|[0-9]{3})\b'

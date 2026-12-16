@@ -1,0 +1,9 @@
+extends: existence
+message: "Tell 10 (hedged confidence): if the author knows it, state it. '%s'"
+level: suggestion
+ignorecase: true
+tokens:
+  - eu acho que
+  - talvez seja possível dizer
+  - it could be argued
+  - I think that's

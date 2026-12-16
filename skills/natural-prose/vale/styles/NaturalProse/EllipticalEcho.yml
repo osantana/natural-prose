@@ -1,0 +1,10 @@
+extends: existence
+message: "Tell 16 (elliptical echo): put both cases in the same condition. '%s'"
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\be o mesmo vale para\b'
+  - '\bassim como (?:um|uma) '
+  - '\band so (?:is|are|does|do)\b'
+  - '\bas (?:does|do) '

@@ -1,0 +1,20 @@
+extends: existence
+message: "Tell 8 (register-wrong word): use the word the author would use at a bar. '%s'"
+level: suggestion
+ignorecase: true
+tokens:
+  - alavanc\p{L}*
+  - mergulh\p{L}* (?:em|n[oa]s?)
+  - crucia(?:l|is)
+  - fundamenta(?:l|is)
+  - robust[oa]s?
+  - limiar
+  - é essencial
+  - delv(?:e|es|ed|ing)
+  - leverag(?:e|es|ed|ing)
+  - landscape
+  - tapestry
+  - crucial
+  - robust
+  - seamless(?:ly)?
+  - elevat(?:e|es|ed|ing)

@@ -1,0 +1,21 @@
+extends: existence
+message: "Tell 6 (hollow emphasis): delete it; if the sentence falls flat, fix the sentence. '%s'"
+level: warning
+ignorecase: true
+tokens:
+  - honestamente
+  - na verdade
+  - sinceramente
+  - o que é interessante
+  - isso é importante
+  - aqui está o ponto
+  - o que importa é
+  - vamos ser francos
+  - honestly
+  - actually
+  - to be fair
+  - here's the thing
+  - here's what's interesting
+  - this matters
+  - what's important is
+  - let's be real

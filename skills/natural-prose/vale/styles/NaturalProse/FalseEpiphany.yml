@@ -1,0 +1,11 @@
+extends: existence
+message: "Tell 3 (false epiphany): tell what really happened, or make the transition with the idea itself. '%s'"
+level: warning
+ignorecase: true
+tokens:
+  - caiu a ficha
+  - foi aí que
+  - e então eu percebi
+  - it hit me
+  - dawned on me
+  - that's when I realized

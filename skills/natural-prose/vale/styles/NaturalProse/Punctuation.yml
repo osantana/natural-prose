@@ -1,0 +1,7 @@
+extends: existence
+message: "Tell 12 (punctuation reflex): keep '%s' only if the author uses it; otherwise use a comma, parentheses or a new sentence."
+level: suggestion
+nonword: true
+tokens:
+  - '—'
+  - ';'

@@ -1,0 +1,7 @@
+extends: existence
+message: "Tell 2 (counting parallelism): give the context instead of the number symmetry. '%s'"
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:dois|duas|três|quatro|cinco|two|three|four|five) \p{L}+, (?:um|uma|dois|duas|três|quatro|cinco|one|two|three|four|five) \p{L}+\.'

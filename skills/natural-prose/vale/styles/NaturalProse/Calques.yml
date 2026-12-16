@@ -1,0 +1,14 @@
+extends: substitution
+message: "Tell 14 (calque from English): prefer '%s' over '%s', unless the author uses it on purpose."
+level: warning
+ignorecase: true
+swap:
+  regenerad[oa]s?: gerada de novo
+  endereç\p{L}+: tratar
+  eventualmente: no fim|uma hora
+  assumir que: supor que
+  aplicar para (?:a )?vaga: se candidatar
+  performa\p{L}*: ter desempenho
+  delet\p{L}+: apagar
+  customiz\p{L}+: personalizar
+  legendári[oa]s?: lendário

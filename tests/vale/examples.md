@@ -1,0 +1,95 @@
+Não é sobre velocidade, é sobre confiança.
+
+Não só X, mas também Y.
+
+It's not a game, it's infrastructure.
+
+This isn't about speed. It's about trust.
+
+Três profissões, três salários.
+
+Dois trabalhos, um salário.
+
+Three jobs, three paychecks.
+
+Two roles, one salary.
+
+Foi aí que caiu a ficha.
+
+And then it hit me.
+
+That's when I realized.
+
+A few weeks ago it dawned on me.
+
+Honestamente, isso é importante.
+
+Na verdade, aqui está o ponto.
+
+Honestly, here's the thing.
+
+To be fair, this matters.
+
+Porque no fim das contas, é isso que importa.
+
+Because at the end of the day, that's what counts.
+
+Precisamos alavancar uma solução robusta.
+
+Vamos mergulhar em um cenário crucial.
+
+Let's delve into this rich tapestry.
+
+We leverage a robust and seamless landscape.
+
+Eu acho que é para isso que serve.
+
+It could be argued that this works.
+
+Em resumo, fica a reflexão.
+
+In the end, food for thought.
+
+Ele mudou tudo — de novo.
+
+Ele mudou tudo; de novo.
+
+A imagem foi regenerada.
+
+Precisamos endereçar esse problema.
+
+Eventualmente vamos deletar e customizar tudo.
+
+Ele vai aplicar para a vaga.
+
+Um jogo legendário.
+
+Vou deletá-lo amanhã.
+
+Um segredo inexistente é um erro.
+
+Um timeout é um retry.
+
+Registro duplicado é no-op.
+
+Lista vazia é 200, não 404.
+
+Campo vazio é o valor padrão.
+
+A secret that does not exist is an error.
+
+A timeout is a retry.
+
+A duplicate request is a no-op.
+
+An expired token is a 401.
+
+An empty field is the default.
+
+Isso falha, e o mesmo vale para uma credencial rejeitada.
+
+Isso falha, assim como uma credencial rejeitada.
+
+It fails, and so is a rejected credential.
+
+It fails, as does a rejected credential.

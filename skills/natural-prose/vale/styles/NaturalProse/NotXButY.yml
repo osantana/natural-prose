@@ -1,0 +1,12 @@
+extends: existence
+message: "Tell 1 (\"not X, but Y\"): state Y and explain it. '%s'"
+level: warning
+ignorecase: true
+nonword: true
+tokens:
+  - '\bnão é [^.]*, é '
+  - '\bnão é [^.]*\. é '
+  - '\bnão só [^.]*,? mas\b'
+  - '\bnot [^.]*, (?:but|it''s) '
+  - '\bisn''t [^.]*\. it''s '
+  - '\bnot only [^.]*,? but\b'

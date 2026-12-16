@@ -25,9 +25,19 @@ On claude.ai, zip the `skills/natural-prose` folder and upload it under Settings
 
 Claude loads the skill on its own when you ask it to draft or edit text in your voice, or when you say a text "sounds like AI". You can also call it directly with `/natural-prose:natural-prose`.
 
+## Lint a draft with Vale
+
+The skill ships [Vale](https://vale.sh) rules for the tells that a pattern can find. Claude uses them when `vale` is installed. You can also run them yourself:
+
+```bash
+vale --config skills/natural-prose/vale/.vale.ini draft.md
+```
+
 ## Contributing
 
 Open an issue or a pull request. New tells are welcome when they come with real examples and a fix that adds substance.
+
+Run `make test` before opening a pull request. It checks that Vale flags every example in `tests/vale/examples.md`, so add the examples of a new tell there.
 
 ## License
 

@@ -139,9 +139,19 @@ Any single tell above can appear in good writing. The signature of generated tex
 
 It is not a style guide toward plainness. Long sentences, jokes, digressions, slang and strong opinions are fine when they are the author's. Cutting a tell should never cut the author's personality with it. When in doubt, keep the author's sentence and flag it instead of rewriting.
 
+## Vale rules
+
+If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with the rules shipped in this skill's `vale/` folder instead of the grep list below:
+
+```
+vale --config <this skill's directory>/vale/.vale.ini <draft file>
+```
+
+They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13 and 17 have no rule: read for them. Each alert is a candidate, not a verdict.
+
 ## Quick grep list
 
-Run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
+When Vale is not installed, run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
 pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "—" | ";"

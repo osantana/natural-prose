@@ -1,0 +1,12 @@
+extends: existence
+message: "Tell 11 (tidy closing): end on the last thing worth saying. '%s'"
+level: warning
+ignorecase: true
+tokens:
+  - em resumo
+  - no fim das contas
+  - fica a reflexão
+  - in the end
+  - at the end of the day
+  - food for thought
+  - so ask yourself

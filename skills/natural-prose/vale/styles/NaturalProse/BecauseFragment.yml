@@ -1,0 +1,8 @@
+extends: existence
+message: "Tell 7 (\"Because\" fragment): attach it to the sentence it explains. '%s'"
+level: warning
+scope: sentence
+ignorecase: true
+nonword: true
+tokens:
+  - '^(?:porque|because)\b'
