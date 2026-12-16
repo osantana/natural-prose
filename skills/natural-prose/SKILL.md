@@ -101,7 +101,7 @@ A summary or a moral the reader did not need. Fix: end on the last thing worth s
 
 ### 12. Punctuation reflexes
 
-Em dashes (—) in pairs for asides and semicolons for joining clauses are the most common typographic tells, because models use them far more than most writers. In pt-BR the user's rule is no em dash at all and almost no semicolon. In other languages, follow the author: if their earlier texts do not use them, do not introduce them. Use commas, parentheses or a new sentence.
+Em dashes (—) in pairs for asides and semicolons for joining clauses are the most common typographic tells, because models use them far more than most writers. Follow the author: if their earlier texts do not use them, do not introduce them. When there is nothing to go by, avoid em dashes and use semicolons sparingly. Use commas, parentheses or a new sentence.
 
 ### 13. Generic where specific would do
 
@@ -141,7 +141,7 @@ It is not a style guide toward plainness. Long sentences, jokes, digressions, sl
 
 ## Quick grep list
 
-Run these over the draft before handing it back. Each hit is a candidate, not a verdict.
+Run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
 pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "—" | ";"
