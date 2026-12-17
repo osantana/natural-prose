@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "natural-prose": {
+      "source": {
+        "source": "github",
+        "repo": "osantana/natural-prose"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "natural-prose@natural-prose": true
+  }
+}
