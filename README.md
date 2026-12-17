@@ -41,7 +41,19 @@ Vale is optional. Without it, Claude falls back to the grep list in `SKILL.md`, 
 - Each alert names the file, the line and the rule, with a level (`suggestion` or `warning`) that sets the noisier checks apart.
 - `make test` checks these rules against 48 examples. The grep list has no tests.
 
-The price is one more tool to install (`brew install vale`), and the YAML rules have to be kept in step with the grep list.
+The price is one more tool to install, and the YAML rules have to be kept in step with the grep list.
+
+To install Vale:
+
+| System | Command |
+|---|---|
+| macOS | `brew install vale` |
+| Windows | `winget install -e --id errata-ai.Vale`, `choco install vale` or `scoop install vale` |
+| Debian, Ubuntu | `sudo apt install vale`, after adding the [pkg.haus](https://pkg.haus) archive |
+| Arch | `sudo pacman -S vale` |
+| Other Linux | `sudo snap install vale` |
+
+There are also prebuilt binaries for all three systems on the [releases page](https://github.com/vale-cli/vale/releases), and more options in [Vale's install guide](https://docs.vale.sh/topics/installation).
 
 Neither covers everything. Tells 4, 5, 9, 13 and 17 still need a careful read. Tell 15 is about the shape of a sentence, so a pattern only catches its most common outcome words. Treat every alert as a candidate, not a verdict.
 
