@@ -33,6 +33,18 @@ The skill ships [Vale](https://vale.sh) rules for the tells that a pattern can f
 vale --config skills/natural-prose/vale/.vale.ini draft.md
 ```
 
+Vale is optional. Without it, Claude falls back to the grep list in `SKILL.md`, which needs nothing installed. With it, the check is more precise:
+
+- It skips code blocks and inline code, where grep would flag every `;` and `—` in an example.
+- It finds patterns that span two sentences ("It's not X. It's Y.") and a "Because" at the start of a sentence, not only at the start of a line.
+- It matches accented words in any inflection, such as "endereçar" or "deletá-lo".
+- Each alert names the file, the line and the rule, with a level (`suggestion` or `warning`) that sets the noisier checks apart.
+- `make test` checks these rules against 48 examples. The grep list has no tests.
+
+The price is one more tool to install (`brew install vale`), and the YAML rules have to be kept in step with the grep list.
+
+Neither covers everything. Tells 4, 5, 9, 13 and 17 still need a careful read. Tell 15 is about the shape of a sentence, so a pattern only catches its most common outcome words. Treat every alert as a candidate, not a verdict.
+
 ## Contributing
 
 Open an issue or a pull request. New tells are welcome when they come with real examples and a fix that adds substance.
