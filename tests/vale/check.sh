@@ -18,3 +18,12 @@ if [ -n "$missed" ]; then
   exit 1
 fi
 echo "All $(echo "$expected" | wc -l | tr -d ' ') examples flagged."
+
+# clean.md holds text that no rule may flag.
+false_alarms="$(vale --config "$config" --output=line "$here/clean.md" || true)"
+if [ -n "$false_alarms" ]; then
+  echo "Vale flagged clean text:"
+  echo "$false_alarms"
+  exit 1
+fi
+echo "Clean text not flagged."

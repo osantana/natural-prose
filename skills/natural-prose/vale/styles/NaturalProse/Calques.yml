@@ -8,7 +8,7 @@ swap:
   eventualmente: no fim|uma hora
   assumir que: supor que
   aplicar para (?:a )?vaga: se candidatar
-  performa\p{L}*: ter desempenho
-  delet\p{L}+: apagar
-  customiz\p{L}+: personalizar
+  perform(?:ar\p{L}*|ad[oa]s?|ando|am|amos|ou|ei|em|a|as): ter desempenho
+  delet(?:[aáo]\p{L}*|e[im]): apagar
+  customiz(?:a[rdçn]\p{L}*|[aá]ve\p{L}*|ou|ei|em|o|a|as|am): personalizar
   legendári[oa]s?: lendário
