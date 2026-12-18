@@ -7,7 +7,7 @@
   "plugins": [
     {
       "name": "natural-prose",
-      "source": "./",
+      "source": "./plugin",
       "description": "Write and revise prose a person will sign without the tells of machine-generated text."
     }
   ]

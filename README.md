@@ -19,7 +19,7 @@ On older Claude Code versions, add the marketplace first:
 /plugin install natural-prose@natural-prose
 ```
 
-On claude.ai, zip the `skills/natural-prose` folder and upload it under Settings > Capabilities > Skills.
+On claude.ai, zip the `plugin/skills/natural-prose` folder (or download the zip from the latest release) and upload it under Settings > Capabilities > Skills.
 
 ## Use
 
@@ -30,7 +30,7 @@ Claude loads the skill on its own when you ask it to draft or edit text in your 
 The skill ships [Vale](https://vale.sh) rules for the tells that a pattern can find. Claude uses them when `vale` is installed. You can also run them yourself:
 
 ```bash
-vale --config skills/natural-prose/vale/.vale.ini draft.md
+vale --config plugin/skills/natural-prose/vale/.vale.ini draft.md
 ```
 
 Vale is optional. Without it, Claude falls back to the grep list in `SKILL.md`, which needs nothing installed. With it, the check is more precise:
