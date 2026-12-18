@@ -131,7 +131,16 @@ A cause and its effect joined by "is", as if they were the same thing. A missing
 
 A second case bolted onto the end of a sentence as a short echo of the first, for cadence. The reader has to copy the verb and the complement from the first clause to make sense of it, and the two cases end up in two different grammatical shapes. Fix: put both cases in the same condition. "If the secret does not exist or the credential is rejected, the function raises an error."
 
-### 17. Stacking
+### 17. A scenario packed into a noun phrase
+
+> pt-BR: "O mesmo arquivo duas vezes vira um documento." / "O mesmo valor de duas fontes não é casado."
+> en: "The same file twice makes one document." / "The same value from two sources is not matched." / "Two clicks, one order."
+
+An event (someone uploads a file twice, two sources send one value) is written as a noun phrase with no actor and no verb, then given a verb it can't really perform ("makes", "is"). It reads like a headline or a slide bullet, and the reader has to rebuild who did what. It often opens a bolded list item. Fix: write the event as a clause, with its verb and, when there is one, its actor. "Uploading the same file twice doesn't create a second document." "v1 doesn't match a value that arrives from two sources."
+
+It is related to tell 15 (a condition declared to be its outcome), but tell 15 needs "is" plus an outcome noun. This tell is about the missing verb in the subject itself.
+
+### 18. Stacking
 
 Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
 
@@ -147,13 +156,13 @@ If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with 
 vale --config <this skill's directory>/vale/.vale.ini <draft file>
 ```
 
-They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13 and 17 have no rule: read for them. Each alert is a candidate, not a verdict.
+They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13 and 18 have no rule, and the rule for tell 17 catches only a few of its forms: read for them. Each alert is a candidate, not a verdict.
 
 ## Quick grep list
 
 When Vale is not installed, run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
-pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "—" | ";"
-en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "—" | ";"
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "—" | ";"
 ```

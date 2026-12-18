@@ -1,0 +1,9 @@
+extends: existence
+message: "Tell 17 (packed scenario): write the event as a clause with its verb and actor. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:twice|again|two times)\s+(?:makes?|is|are|gives?|creates?|returns?)\b'
+  - '\bthe same \w+(?: \w+)? from two\b'
+  - '\bduas vezes\s+(?:vira|é|gera|cria)\b'

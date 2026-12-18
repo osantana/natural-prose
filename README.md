@@ -2,7 +2,7 @@
 
 A [Claude](https://claude.com) skill for writing and revising prose that a person will sign (blog posts, book chapters, newsletters, talks, long emails) without the tells of machine-generated text.
 
-It lists seventeen patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
+It lists eighteen patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
 
 ## Install
 
@@ -55,7 +55,7 @@ To install Vale:
 
 There are also prebuilt binaries for all three systems on the [releases page](https://github.com/vale-cli/vale/releases), and more options in [Vale's install guide](https://docs.vale.sh/topics/installation).
 
-Neither covers everything. Tells 4, 5, 9, 13 and 17 still need a careful read. Tell 15 is about the shape of a sentence, so a pattern only catches its most common outcome words. Treat every alert as a candidate, not a verdict.
+Neither covers everything. Tells 4, 5, 9, 13 and 18 still need a careful read, and the rule for tell 17 catches only a few of its forms. Tell 15 is about the shape of a sentence, so a pattern only catches its most common outcome words. Treat every alert as a candidate, not a verdict.
 
 ## Contributing
 

@@ -93,3 +93,7 @@ Isso falha, assim como uma credencial rejeitada.
 It fails, and so is a rejected credential.
 
 It fails, as does a rejected credential.
+
+The same file twice makes one document.
+
+O mesmo arquivo duas vezes vira um documento.
