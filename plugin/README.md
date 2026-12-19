@@ -6,7 +6,7 @@ It lists eighteen patterns that language models overuse, why each one reads as g
 
 Run it with `/natural-prose:natural-prose`, or ask Claude to make a text sound less like AI.
 
-If [Vale](https://vale.sh) is installed, the skill lints drafts with the rules in `skills/natural-prose/vale/`. Without it, Claude uses a grep list instead.
+If [Vale](https://vale.sh) is installed, the skill lints drafts with the rules in `skills/natural-prose/vale/styles/`. Without it, Claude uses a grep list instead.
 
 Source, tests and contributing: https://github.com/osantana/natural-prose
 

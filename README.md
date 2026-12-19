@@ -27,10 +27,10 @@ Claude loads the skill on its own when you ask it to draft or edit text in your 
 
 ## Lint a draft with Vale
 
-The skill ships [Vale](https://vale.sh) rules for the tells that a pattern can find. Claude uses them when `vale` is installed. You can also run them yourself:
+The skill ships [Vale](https://vale.sh) rules for the tells that a pattern can find. Claude uses them when `vale` is installed. You can also run them yourself with the `.vale.ini` at the root of this repository:
 
 ```bash
-vale --config plugin/skills/natural-prose/vale/.vale.ini draft.md
+vale --config path/to/natural-prose/.vale.ini draft.md
 ```
 
 Vale is optional. Without it, Claude falls back to the grep list in `SKILL.md`, which needs nothing installed. With it, the check is more precise:

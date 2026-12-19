@@ -150,11 +150,17 @@ It is not a style guide toward plainness. Long sentences, jokes, digressions, sl
 
 ## Vale rules
 
-If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with the rules shipped in this skill's `vale/` folder instead of the grep list below:
+If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with the rules shipped in this skill's `vale/styles` folder instead of the grep list below. Write this config to a temporary file, with `<styles>` replaced by the absolute path of that folder:
 
 ```
-vale --config <this skill's directory>/vale/.vale.ini <draft file>
+StylesPath = <styles>
+MinAlertLevel = suggestion
+
+[*.{md,txt,adoc,rst,html}]
+BasedOnStyles = NaturalProse
 ```
+
+Then run `vale --config <that file> <draft file>`.
 
 They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13 and 18 have no rule, and the rule for tell 17 catches only a few of its forms: read for them. Each alert is a candidate, not a verdict.
 

@@ -3,7 +3,7 @@
 set -euo pipefail
 
 here="$(cd "$(dirname "$0")" && pwd)"
-config="$here/../../plugin/skills/natural-prose/vale/.vale.ini"
+config="$here/../../.vale.ini"
 examples="$here/examples.md"
 
 flagged="$(vale --config "$config" --output=line "$examples" | cut -d: -f2 | sort -u || true)"
