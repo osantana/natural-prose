@@ -1,6 +1,6 @@
 # natural-prose
 
-A [Claude](https://claude.com) skill for writing and revising prose that a person will sign (blog posts, book chapters, newsletters, talks, long emails) without the tells of machine-generated text.
+A [Claude](https://claude.com) skill for writing and revising prose that a person will sign (blog posts, book chapters, newsletters, talks, video scripts, long emails) without the tells of machine-generated text.
 
 It lists twenty-three patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
 
@@ -24,6 +24,13 @@ On claude.ai, zip the `plugin/skills/natural-prose` folder (or download the zip 
 ## Use
 
 Claude loads the skill on its own when you ask it to draft or edit text in your voice, or when you say a text "sounds like AI". You can also call it directly with `/natural-prose:natural-prose`.
+
+How loose the language can be depends on how the text reaches people, so the skill has two registers:
+
+- `/natural-prose:video` is for text that is heard: video narration, talks, podcasts. Everyday expressions and contractions are welcome, and each sentence has to fit in one breath.
+- `/natural-prose:article` is for text that is read: blog posts, essays, newsletters, chapters. Everyday expressions go in sparingly, and longer sentences are fine.
+
+Without a command, Claude picks the register from the text, and falls back to article when it can't tell. The rules for each one are in `plugin/skills/natural-prose/registers/`.
 
 ## Lint a draft with Vale
 

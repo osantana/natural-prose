@@ -1,6 +1,6 @@
 ---
 name: natural-prose
-description: Write and revise prose that a person will sign (blog posts, book chapters, prefaces, newsletters, talks, long emails, docs meant for humans) without the tells of machine-generated text. Use it whenever drafting or editing text in the author's own voice, whenever the user says a text "sounds like AI", asks to "make it natural", "humanize", "remove AI vibes", or asks for a review of writing style. Works in any language; the patterns are listed for pt-BR and English and transfer to others.
+description: Write and revise prose that a person will sign (blog posts, book chapters, prefaces, newsletters, talks, video scripts, long emails, docs meant for humans) without the tells of machine-generated text. Use it whenever drafting or editing text in the author's own voice, whenever the user says a text "sounds like AI", asks to "make it natural", "humanize", "remove AI vibes", or asks for a review of writing style. Works in any language; the patterns are listed for pt-BR and English and transfer to others.
 ---
 
 # Natural prose
@@ -13,7 +13,7 @@ This skill is a checklist to run over any text that a person will publish under 
 
 1. **Read the author first.** Before drafting, read two or three texts the author already published (earlier chapters, old posts, the rest of the document). Note their register: how they address the reader, how long their paragraphs run, how they joke, which words they never use. Match that. The goal is their voice, not a neutral "clean" voice.
 2. **Draft for information.** Every sentence should tell the reader something they did not know a sentence ago: a fact, a cause, a detail, a story. If a sentence exists only for rhythm or emphasis, it is a candidate for deletion.
-3. **Hunt the tells.** Reread the draft with the list below open. Grep for the fixed phrases; read for the structural ones.
+3. **Hunt the tells.** Pick the register first (see "Registers" below). Reread the draft with the list below open. Grep for the fixed phrases; read for the structural ones.
 4. **Fix by adding substance, not by rephrasing the tic.** A punchline replaced by another punchline is still a punchline. Replace it with the context, the example or the plain statement that the punchline was hiding.
 5. **Never invent the substance.** Tells 3, 13 and 20 are fixed with real details, and only the author has them. Do not make up an anecdote, a date, a number or a scenario to fill the hole. Leave a visible placeholder (`[qual projeto? quando?]`) or ask, and say in your notes which details are missing. An invented detail in a signed text is worse than the tell it replaced.
 6. **Keep the author's own oddities.** Typos aside, an author's idiosyncratic phrasing, running jokes and sentence fragments are what make the text theirs. Do not sand them off.
@@ -185,29 +185,22 @@ Any single tell above can appear in good writing. The signature of generated tex
 
 It is not a style guide toward plainness. Long sentences, jokes, digressions, slang and strong opinions are fine when they are the author's. Cutting a tell should never cut the author's personality with it. When in doubt, keep the author's sentence and flag it instead of rewriting.
 
-## Scripts for voice
+## Registers
 
-A video script, a talk or a podcast is heard, not read. The listener can't reread a sentence, so the text needs a few extra checks on top of the tells:
+The tells apply to every text, but how loose the language can be depends on how the text reaches people. Each register has a file in this skill's `registers` folder that says what it allows, what it tightens and which Vale config to run:
 
-- **One breath per sentence.** Past about 25 words, or with a clause nested inside another, the narrator runs out of air and the listener loses the subject. Split it. "It held almost three times as much, the games cost about half as much, and when you got tired of one, a shop would erase it..." becomes three sentences.
-- **Every pronoun has one obvious referent.** On the page the eye can go back. In the ear, "it" means the last thing named. "It was a floppy disk drive. It held almost three times as much" makes the drive hold the games.
-- **Name the thing, not the machine around it.** Say what the listener holds or sees: the disk, not the drive, unless the drive is the point.
-- **Spoken register.** Words a person says out loud ("goodbye", "bigger") over words that sound written ("farewell", "larger in capacity").
-- **Anchors move with the words.** When the script ties a visual or a cue to a phrase of the narration (`at: "It held"`), any edit to that phrase must update the anchor too.
+- `registers/video.md`: heard, not read. Video narration, talks, podcasts. Everyday expressions and contractions are welcome, sentences fit in one breath, every pronoun has one obvious referent.
+- `registers/article.md`: read on a page. Blog posts, essays, newsletters, chapters, docs. Everyday expressions sparingly, longer sentences allowed, precise numbers.
+
+Pick the register at step 3 of the workflow and read its file:
+
+1. If the skill was called with an argument (`video` or `article`), use it.
+2. Otherwise infer it from the text: scene headings, cue lines, timings or "narration" mean video. Front matter for a post, a chapter heading or an email mean article.
+3. If you can't tell, use article and say so.
 
 ## Vale rules
 
-If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with the rules shipped in this skill's `vale/styles` folder instead of the grep list below. Write this config to a temporary file, with `<styles>` replaced by the absolute path of that folder:
-
-```
-StylesPath = <styles>
-MinAlertLevel = suggestion
-
-[*.{md,txt,adoc,rst,html}]
-BasedOnStyles = NaturalProse
-```
-
-Then run `vale --config <that file> <draft file>`. For a script that will be read aloud, use `BasedOnStyles = NaturalProse, NaturalProseVoice` to also flag sentences longer than 25 words.
+If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with the rules shipped in this skill's `vale/styles` folder instead of the grep list below. Write the config from the register's file to a temporary file, with `<styles>` replaced by the absolute path of that folder. Then run `vale --config <that file> <draft file>`. The article config runs the `NaturalProse` style. The video config adds `NaturalProseVoice`, which flags sentences longer than 25 words.
 
 They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13, 20 and 23 have no rule, and the rules for tells 17, 18 and 19 catch only a few of their forms: read for them. Each alert is a candidate, not a verdict.
 
