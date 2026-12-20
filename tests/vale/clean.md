@@ -15,3 +15,9 @@ She left the room, slamming the door.
 We moved the cache to the edge. Latency fell from 180 ms to 40 ms.
 
 After the release, the team shipped every week instead of every month.
+
+A equipe analisou os logs e corrigiu o bug.
+
+The analysis took two days, and we decided to ship on Friday.
+
+Ela realizou o sonho de morar no Japão.

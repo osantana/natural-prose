@@ -73,8 +73,8 @@ A fragment opening with a causal conjunction, used for gravity. Fix: attach it t
 
 ### 8. Dictionary-correct, register-wrong words
 
-> pt-BR: "infraestrutura" for a hobby setup, "percepção", "limiar", "robusto", "alavancar", "elevar", "navegar (um cenário)", "mergulhar em", "crucial", "fundamental", "é essencial"
-> en: "infrastructure" for a sim rig, "trust" for a simulator's accuracy, "threshold", "perception", "leverage", "elevate", "navigate", "delve", "landscape", "tapestry", "crucial", "robust", "seamless", "farewell" for a plain goodbye
+> pt-BR: "infraestrutura" for a hobby setup, "percepção", "limiar", "robusto", "alavancar", "elevar", "navegar (um cenário)", "mergulhar em", "crucial", "fundamental", "é essencial", and corporate jargon such as "disponibilizar", "viabilizar", "funcionalidade", "utilizar", "a nível de"
+> en: "infrastructure" for a sim rig, "trust" for a simulator's accuracy, "threshold", "perception", "leverage", "elevate", "navigate", "delve", "landscape", "tapestry", "crucial", "robust", "seamless", "farewell" for a plain goodbye, "utilize", "functionality", "facilitate"
 
 Technically defensible words that a person would not pick for that subject. This is the uncanny valley of vocabulary: the reader cannot say what is wrong, only that nobody talks like that. Fix: use the word the author would use at a bar. "Accuracy", not "trust". "Setup", not "infrastructure".
 
@@ -177,7 +177,14 @@ Set phrases that were vivid once and now fill a slot: "divisor de águas", "pont
 
 This is about the stock phrases of written prose, not about everyday speech. An expression the author uses when talking ("deu ruim", "pegar no tranco", "no frigir dos ovos" said with a wink) is their voice, above all in a script read aloud. The test: would the author say it at a bar, or only write it in a report?
 
-### 23. Stacking
+### 23. A light verb carrying a noun
+
+> pt-BR: "A equipe realizou uma análise dos logs e efetuou a implementação da correção." / "Vamos fazer uma revisão do código."
+> en: "The team conducted an analysis of the logs and performed the implementation of a fix." / "We need to make a decision about the release."
+
+A verb with almost no meaning ("realizar", "efetuar", "promover", "fazer", "conduct", "perform", "make") does the grammar, and a noun made from the real verb carries the meaning: "análise" for "analisar", "decision" for "decide". Models reach for it because it sounds formal and safe, and it lets the sentence skip who did what. The sentence gets longer and slower, and every one of them sounds like a minute of a meeting. Fix: use the verb inside the noun. "A equipe analisou os logs e corrigiu o bug." "We need to decide about the release." Keep the noun when it is the subject of the sentence ("The analysis took two days").
+
+### 24. Stacking
 
 Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
 
@@ -202,13 +209,13 @@ Pick the register at step 3 of the workflow and read its file:
 
 If [Vale](https://vale.sh) is installed (`vale --version`), lint the draft with the rules shipped in this skill's `vale/styles` folder instead of the grep list below. Write the config from the register's file to a temporary file, with `<styles>` replaced by the absolute path of that folder. Then run `vale --config <that file> <draft file>`. The article config runs the `NaturalProse` style. The video config adds `NaturalProseVoice`, which flags sentences longer than 25 words.
 
-They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13, 20 and 23 have no rule, and the rules for tells 17, 18 and 19 catch only a few of their forms: read for them. Each alert is a candidate, not a verdict.
+They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13, 20 and 24 have no rule, and the rules for tells 17, 18, 19 and 23 catch only a few of their forms: read for them. Each alert is a candidate, not a verdict.
 
 ## Quick grep list
 
 When Vale is not installed, run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
-pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "vezes mais( [a-zà-ú]+)?[.,;!?]" | "metade do (preço|custo|tamanho|tempo)[.,;!?]" | "(disse|afirmou|contou|diz) (que )?(a |o |sua |seu )?[a-zà-ú]+ (pretendia|queria|planejava)" | ", (garantindo|permitindo|possibilitando|proporcionando|reforçando|evidenciando|destacando|consolidando|contribuindo)" | "divisor de águas" | "pontapé inicial" | "à tona" | "leque de" | "a mágica acontece" | "ponta do iceberg" | "zona de conforto" | "—" | ";"
-en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "(twice|times|half) as [a-z]+[.,;!?]" | "[0-9]+x [a-z]+er[.,;!?]" | "(said|says|claimed) (that )?(the |his |her |their )?[a-z]+ (had )?(intended|wanted|planned)" | "farewell" | ", (ensuring|highlighting|underscoring|showcasing|enabling|fostering|emphasizing|paving|contributing)" | "game.changer" | "testament to" | "tip of the iceberg" | "magic happens" | "double-edged sword" | "paradigm shift" | "move the needle" | "—" | ";"
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "vezes mais( [a-zà-ú]+)?[.,;!?]" | "metade do (preço|custo|tamanho|tempo)[.,;!?]" | "(disse|afirmou|contou|diz) (que )?(a |o |sua |seu )?[a-zà-ú]+ (pretendia|queria|planejava)" | ", (garantindo|permitindo|possibilitando|proporcionando|reforçando|evidenciando|destacando|consolidando|contribuindo)" | "divisor de águas" | "pontapé inicial" | "à tona" | "leque de" | "a mágica acontece" | "ponta do iceberg" | "zona de conforto" | "(realiz|efetu|promov)[a-zà-ú]* (a |o |uma |um )?([a-zà-ú]+(ção|mento)|análise|revisão)" | "disponibiliz" | "viabiliz" | "funcionalidade" | "utiliz" | "a nível de" | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "(twice|times|half) as [a-z]+[.,;!?]" | "[0-9]+x [a-z]+er[.,;!?]" | "(said|says|claimed) (that )?(the |his |her |their )?[a-z]+ (had )?(intended|wanted|planned)" | "farewell" | ", (ensuring|highlighting|underscoring|showcasing|enabling|fostering|emphasizing|paving|contributing)" | "game.changer" | "testament to" | "tip of the iceberg" | "magic happens" | "double-edged sword" | "paradigm shift" | "move the needle" | "(conduct|perform|carr(y|ied) out)(s|ed|ing)? (an?|the) [a-z]+(tion|sion|ment|sis)" | "(make|made) (an?|the) decision" | "utiliz" | "functionality" | "facilitat" | "—" | ";"
 ```

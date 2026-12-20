@@ -1,0 +1,11 @@
+extends: existence
+message: "Tell 23 (light verb): use the verb inside the noun. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:realiz|efetu|promov|proced)\p{L}*\s+(?:(?:a|o|uma|um|à|ao)\s+)?(?:\p{L}+(?:ção|ções|mento|mentos)|análises?|revis(?:ão|ões))\b'
+  - '\b(?:fazer|faz|fez|fizemos|fizeram|faço|fazemos|vamos fazer)\s+(?:a|o|uma|um)\s+(?:análise|revisão|avaliação|verificação|implementação|atualização|limpeza|melhoria|comparação)\b'
+  - '\b(?:conduct|perform|carr(?:y|ied|ies|ying) out|undert(?:ake|ook|akes|aking))(?:s|ed|ing)?\s+(?:an?|the)\s+\w+(?:tion|sion|ment|sis|ance|ence)\b'
+  - '\b(?:make|makes|made|making)\s+(?:an?|the)\s+(?:decision|assessment|analysis|improvement|adjustment|evaluation|recommendation)\b'
+  - '\bprovid(?:e|es|ed|ing)\s+(?:support|assistance|guidance|an overview)\b'

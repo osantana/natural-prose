@@ -19,3 +19,10 @@ tokens:
   - seamless(?:ly)?
   - elevat(?:e|es|ed|ing)
   - farewell
+  - disponibiliz\p{L}*
+  - viabiliz\p{L}*
+  - funcionalidades?
+  - utiliz\p{L}*
+  - (?:a|em) nível de
+  - functionalit(?:y|ies)
+  - facilitat(?:e|es|ed|ing)
