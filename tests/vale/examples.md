@@ -97,3 +97,17 @@ It fails, as does a rejected credential.
 The same file twice makes one document.
 
 O mesmo arquivo duas vezes vira um documento.
+
+It held almost three times as much.
+
+The new build is 10x faster.
+
+Cabia quase três vezes mais.
+
+Custava metade do preço.
+
+Miyamoto has said the team intended it to be the last game they released on a cartridge.
+
+Ele disse que a equipe pretendia lançar em cartucho.
+
+It was meant to be their farewell to the cartridge.

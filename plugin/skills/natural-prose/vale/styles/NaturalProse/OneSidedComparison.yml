@@ -1,0 +1,10 @@
+extends: existence
+message: "Tell 18 (comparison with one side missing): say what it is compared with. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:twice|times|half) as \w+[.,;:!?]'
+  - '\b\d+(?:x|×) \w+er[.,;:!?]'
+  - '\bvezes mais(?: \p{L}+)?[.,;:!?]'
+  - '\bmetade do (?:preço|custo|tamanho|tempo)[.,;:!?]'

@@ -27,3 +27,11 @@ if [ -n "$false_alarms" ]; then
   exit 1
 fi
 echo "Clean text not flagged."
+
+# voice.md: only the long sentence on line 1 may trip the NaturalProseVoice style.
+voice_lines="$(vale --config "$here/voice.ini" --output=line "$here/voice.md" | cut -d: -f2 | sort -u || true)"
+if [ "$voice_lines" != "1" ]; then
+  echo "Voice style flagged lines '$voice_lines', expected '1'."
+  exit 1
+fi
+echo "Long sentence flagged for voice."

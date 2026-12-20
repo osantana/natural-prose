@@ -1,0 +1,9 @@
+extends: existence
+message: "Tell 19 (attribution chain): keep one attribution and state the fact. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:said|says|claimed|claims|stated|suggested|noted)(?: that)? (?:the |his |her |their |its )?\w+ (?:had )?(?:intended|wanted|planned|hoped)\b'
+  - '\b(?:reports|sources) (?:suggest|say|said|indicate)(?: that)? (?:the |its )?\w+ (?:had )?(?:intended|wanted|planned)\b'
+  - '\b(?:disse|afirmou|contou|declarou|diz|afirma)(?: que)? (?:a |o |os |as |sua |seu )?\p{L}+ (?:pretendia|queria|planejava|esperava)\b'

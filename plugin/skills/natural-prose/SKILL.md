@@ -15,7 +15,7 @@ This skill is a checklist to run over any text that a person will publish under 
 2. **Draft for information.** Every sentence should tell the reader something they did not know a sentence ago: a fact, a cause, a detail, a story. If a sentence exists only for rhythm or emphasis, it is a candidate for deletion.
 3. **Hunt the tells.** Reread the draft with the list below open. Grep for the fixed phrases; read for the structural ones.
 4. **Fix by adding substance, not by rephrasing the tic.** A punchline replaced by another punchline is still a punchline. Replace it with the context, the example or the plain statement that the punchline was hiding.
-5. **Never invent the substance.** Tells 3 and 13 are fixed with real details, and only the author has them. Do not make up an anecdote, a date, a number or a scenario to fill the hole. Leave a visible placeholder (`[qual projeto? quando?]`) or ask, and say in your notes which details are missing. An invented detail in a signed text is worse than the tell it replaced.
+5. **Never invent the substance.** Tells 3, 13 and 20 are fixed with real details, and only the author has them. Do not make up an anecdote, a date, a number or a scenario to fill the hole. Leave a visible placeholder (`[qual projeto? quando?]`) or ask, and say in your notes which details are missing. An invented detail in a signed text is worse than the tell it replaced.
 6. **Keep the author's own oddities.** Typos aside, an author's idiosyncratic phrasing, running jokes and sentence fragments are what make the text theirs. Do not sand them off.
 
 ## The tells
@@ -74,7 +74,7 @@ A fragment opening with a causal conjunction, used for gravity. Fix: attach it t
 ### 8. Dictionary-correct, register-wrong words
 
 > pt-BR: "infraestrutura" for a hobby setup, "percepção", "limiar", "robusto", "alavancar", "elevar", "navegar (um cenário)", "mergulhar em", "crucial", "fundamental", "é essencial"
-> en: "infrastructure" for a sim rig, "trust" for a simulator's accuracy, "threshold", "perception", "leverage", "elevate", "navigate", "delve", "landscape", "tapestry", "crucial", "robust", "seamless"
+> en: "infrastructure" for a sim rig, "trust" for a simulator's accuracy, "threshold", "perception", "leverage", "elevate", "navigate", "delve", "landscape", "tapestry", "crucial", "robust", "seamless", "farewell" for a plain goodbye
 
 Technically defensible words that a person would not pick for that subject. This is the uncanny valley of vocabulary: the reader cannot say what is wrong, only that nobody talks like that. Fix: use the word the author would use at a bar. "Accuracy", not "trust". "Setup", not "infrastructure".
 
@@ -140,13 +140,44 @@ An event (someone uploads a file twice, two sources send one value) is written a
 
 It is related to tell 15 (a condition declared to be its outcome), but tell 15 needs "is" plus an outcome noun. This tell is about the missing verb in the subject itself.
 
-### 18. Stacking
+### 18. A comparison with one side missing
+
+> pt-BR: "Cabia quase três vezes mais." / "O build novo é duas vezes mais rápido." / "Custava metade do preço."
+> en: "It held almost three times as much." / "The new build is twice as fast." / "It's 10x cheaper."
+
+"Three times as much" needs an "as": three times as much as what? Models drop the second term because the sentence sounds finished without it, and the reader has to guess the baseline. When the text has just named two things, the guess can land on the wrong one: "the cost was half" can mean the drive or the game. Fix: name what is being compared, and check that the ratio is right. "A disk held almost three times as much as a cartridge" (112 KB against 40 KB is almost three, not three).
+
+### 19. An attribution chain
+
+> pt-BR: "Ele disse que a equipe pretendia que aquele fosse o último jogo lançado em cartucho."
+> en: "Miyamoto has said the team intended it to be the last game they released on a cartridge." / "Reports suggest the company had planned to consider a launch."
+
+A source, then whoever intended something, then the thing intended, each with its own verb: "has said", "intended it to be", "released". Models stack them to sound careful about who claims what. The reader has to climb down three clauses to reach the fact. Fix: keep one attribution and say the fact plainly. "Miyamoto has said it was meant to be the team's goodbye to the cartridge." When the source matters, name it once, at the start or at the end.
+
+### 20. Advantages without the cost
+
+> pt-BR: "O disquete cabia três vezes mais, o jogo custava metade e a loja regravava por um décimo do preço." (and nothing about the drive you had to buy)
+> en: "Serverless scales to zero, needs no ops team and bills by the millisecond." (and nothing about cold starts or lock-in)
+
+A list of benefits with the catch left out. It reads like a press release: models summarize sources that sell, and they keep the selling. The reader who knows the catch stops trusting the rest. Fix: say what the benefit cost, and who paid it, in the same paragraph. "To play it, though, you had to buy a drive that cost as much as the console." Only the author or the sources know the catch, so the fix follows workflow step 5: ask or leave a placeholder, never invent one.
+
+### 21. Stacking
 
 Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
 
 ## What this skill is not
 
 It is not a style guide toward plainness. Long sentences, jokes, digressions, slang and strong opinions are fine when they are the author's. Cutting a tell should never cut the author's personality with it. When in doubt, keep the author's sentence and flag it instead of rewriting.
+
+## Scripts for voice
+
+A video script, a talk or a podcast is heard, not read. The listener can't reread a sentence, so the text needs a few extra checks on top of the tells:
+
+- **One breath per sentence.** Past about 25 words, or with a clause nested inside another, the narrator runs out of air and the listener loses the subject. Split it. "It held almost three times as much, the games cost about half as much, and when you got tired of one, a shop would erase it..." becomes three sentences.
+- **Every pronoun has one obvious referent.** On the page the eye can go back. In the ear, "it" means the last thing named. "It was a floppy disk drive. It held almost three times as much" makes the drive hold the games.
+- **Name the thing, not the machine around it.** Say what the listener holds or sees: the disk, not the drive, unless the drive is the point.
+- **Spoken register.** Words a person says out loud ("goodbye", "bigger") over words that sound written ("farewell", "larger in capacity").
+- **Anchors move with the words.** When the script ties a visual or a cue to a phrase of the narration (`at: "It held"`), any edit to that phrase must update the anchor too.
 
 ## Vale rules
 
@@ -160,15 +191,15 @@ MinAlertLevel = suggestion
 BasedOnStyles = NaturalProse
 ```
 
-Then run `vale --config <that file> <draft file>`.
+Then run `vale --config <that file> <draft file>`. For a script that will be read aloud, use `BasedOnStyles = NaturalProse, NaturalProseVoice` to also flag sentences longer than 25 words.
 
-They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13 and 18 have no rule, and the rule for tell 17 catches only a few of its forms: read for them. Each alert is a candidate, not a verdict.
+They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13, 20 and 21 have no rule, and the rules for tells 17, 18 and 19 catch only a few of their forms: read for them. Each alert is a candidate, not a verdict.
 
 ## Quick grep list
 
 When Vale is not installed, run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
-pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "—" | ";"
-en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "—" | ";"
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "vezes mais( [a-zà-ú]+)?[.,;!?]" | "metade do (preço|custo|tamanho|tempo)[.,;!?]" | "(disse|afirmou|contou|diz) (que )?(a |o |sua |seu )?[a-zà-ú]+ (pretendia|queria|planejava)" | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "(twice|times|half) as [a-z]+[.,;!?]" | "[0-9]+x [a-z]+er[.,;!?]" | "(said|says|claimed) (that )?(the |his |her |their )?[a-z]+ (had )?(intended|wanted|planned)" | "farewell" | "—" | ";"
 ```
