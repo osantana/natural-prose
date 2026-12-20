@@ -111,3 +111,13 @@ Miyamoto has said the team intended it to be the last game they released on a ca
 Ele disse que a equipe pretendia lançar em cartucho.
 
 It was meant to be their farewell to the cartridge.
+
+The cache moved to the edge, ensuring a smoother experience.
+
+O time migrou para Postgres, permitindo consultas mais rápidas.
+
+O lançamento foi um divisor de águas para o time.
+
+The release was a game-changer.
+
+The project is a testament to the team's work.

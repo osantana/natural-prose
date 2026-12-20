@@ -1,0 +1,10 @@
+extends: existence
+message: "Tell 21 (trailing gerund): stop at the fact and give the result its own sentence. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - ',\s+(?:ensuring|highlighting|underscoring|showcasing|enabling|fostering|emphasizing|cementing|solidifying)\b'
+  - ',\s+(?:paving the way|contributing to|reflecting (?:its|their|our|the))\b'
+  - ',\s+(?:garantindo|permitindo|possibilitando|proporcionando|reforçando|evidenciando|destacando|consolidando)\b'
+  - ',\s+(?:contribuindo para|refletindo (?:o|a|seu|sua)|sendo que)\b'

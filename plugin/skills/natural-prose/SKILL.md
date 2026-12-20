@@ -161,7 +161,23 @@ A source, then whoever intended something, then the thing intended, each with it
 
 A list of benefits with the catch left out. It reads like a press release: models summarize sources that sell, and they keep the selling. The reader who knows the catch stops trusting the rest. Fix: say what the benefit cost, and who paid it, in the same paragraph. "To play it, though, you had to buy a drive that cost as much as the console." Only the author or the sources know the catch, so the fix follows workflow step 5: ask or leave a placeholder, never invent one.
 
-### 21. Stacking
+### 21. A trailing gerund that comments on the fact
+
+> pt-BR: "O cache foi movido para a borda, reduzindo a latência e garantindo uma experiência mais fluida." / "O time migrou para Postgres, permitindo consultas mais rápidas."
+> en: "The cache moved to the edge, reducing latency and ensuring a smoother experience." / "The team adopted typed configs, highlighting its commitment to reliability."
+
+A plain fact, then a comma and a gerund that tells the reader what the fact means: "ensuring", "highlighting", "enabling", "garantindo", "permitindo", "reforçando". The tail has no subject of its own, so nobody stands behind the claim, and it usually has no number either. Models end a large share of their sentences this way because it sounds like analysis. Fix: stop at the fact, then give the result its own sentence, with a subject and the evidence. "We moved the cache to the edge. Latency fell from 180 ms to 40 ms." If the result is unknown, say so or leave a placeholder (workflow step 5). A gerund that describes how something happened ("She left, slamming the door") is fine.
+
+### 22. Stock phrases
+
+> pt-BR: "O lançamento foi um divisor de águas e trouxe à tona um leque de opções." / "Foi o pontapé inicial, e é aí que a mágica acontece."
+> en: "The release was a game-changer that opened up a whole new world of possibilities." / "The project is a testament to the team's work, and this is where the magic happens."
+
+Set phrases that were vivid once and now fill a slot: "divisor de águas", "pontapé inicial", "trazer à tona", "leque de opções", "game-changer", "tip of the iceberg", "a testament to". A model picks the most likely phrase for each slot, and the most likely phrase is the most worn one. The reader skips it, and it hides the fact that was supposed to be there. Fix: say what changed, started or was revealed. "After the release, the team shipped every week instead of every month."
+
+This is about the stock phrases of written prose, not about everyday speech. An expression the author uses when talking ("deu ruim", "pegar no tranco", "no frigir dos ovos" said with a wink) is their voice, above all in a script read aloud. The test: would the author say it at a bar, or only write it in a report?
+
+### 23. Stacking
 
 Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
 
@@ -193,13 +209,13 @@ BasedOnStyles = NaturalProse
 
 Then run `vale --config <that file> <draft file>`. For a script that will be read aloud, use `BasedOnStyles = NaturalProse, NaturalProseVoice` to also flag sentences longer than 25 words.
 
-They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13, 20 and 21 have no rule, and the rules for tells 17, 18 and 19 catch only a few of their forms: read for them. Each alert is a candidate, not a verdict.
+They cover the same patterns, plus a few that span two sentences, and they skip code blocks. Tells 4, 5, 9, 13, 20 and 23 have no rule, and the rules for tells 17, 18 and 19 catch only a few of their forms: read for them. Each alert is a candidate, not a verdict.
 
 ## Quick grep list
 
 When Vale is not installed, run these with `grep -inE` (case-insensitive, extended regex) over the draft before handing it back. Each hit is a candidate, not a verdict.
 
 ```
-pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "vezes mais( [a-zà-ú]+)?[.,;!?]" | "metade do (preço|custo|tamanho|tempo)[.,;!?]" | "(disse|afirmou|contou|diz) (que )?(a |o |sua |seu )?[a-zà-ú]+ (pretendia|queria|planejava)" | "—" | ";"
-en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "(twice|times|half) as [a-z]+[.,;!?]" | "[0-9]+x [a-z]+er[.,;!?]" | "(said|says|claimed) (that )?(the |his |her |their )?[a-z]+ (had )?(intended|wanted|planned)" | "farewell" | "—" | ";"
+pt-BR: "não é .*, é " | "não só .*, mas" | "caiu a ficha" | "foi aí que" | "honestamente" | "na verdade" | "sinceramente" | "o que é interessante" | "isso é importante" | "aqui está o ponto" | "^Porque " | "em resumo" | "no fim das contas" | "fica a reflexão" | "mergulhar" | "crucial" | "fundamental" | "robusto" | "alavancar" | "regenerad" | "endereçar" | "eventualmente" | "assumir que" | "aplicar para" | "performa" | "deletar" | "customizar" | "legendári" | "é (um |uma |o |a )?(valor )?(erro|falha|retry|no-op|padrão|[0-9]{3})" | "e o mesmo vale para" | "assim como (um|uma) " | "duas vezes (vira|é) " | "vezes mais( [a-zà-ú]+)?[.,;!?]" | "metade do (preço|custo|tamanho|tempo)[.,;!?]" | "(disse|afirmou|contou|diz) (que )?(a |o |sua |seu )?[a-zà-ú]+ (pretendia|queria|planejava)" | ", (garantindo|permitindo|possibilitando|proporcionando|reforçando|evidenciando|destacando|consolidando|contribuindo)" | "divisor de águas" | "pontapé inicial" | "à tona" | "leque de" | "a mágica acontece" | "ponta do iceberg" | "zona de conforto" | "—" | ";"
+en: "not .*, (but|it's) " | "it hit me" | "dawned on me" | "that's when I realized" | "honestly" | "actually" | "here's the thing" | "here's what" | "this matters" | "^Because " | "in the end" | "at the end of the day" | "delve" | "leverage" | "landscape" | "tapestry" | "crucial" | "robust" | "seamless" | "is (an? |the )?(error|failure|retry|no-op|default|[0-9]{3})" | "and so (is|are|does|do) " | "as (does|do) " | "twice (makes|is) " | "(twice|times|half) as [a-z]+[.,;!?]" | "[0-9]+x [a-z]+er[.,;!?]" | "(said|says|claimed) (that )?(the |his |her |their )?[a-z]+ (had )?(intended|wanted|planned)" | "farewell" | ", (ensuring|highlighting|underscoring|showcasing|enabling|fostering|emphasizing|paving|contributing)" | "game.changer" | "testament to" | "tip of the iceberg" | "magic happens" | "double-edged sword" | "paradigm shift" | "move the needle" | "—" | ";"
 ```

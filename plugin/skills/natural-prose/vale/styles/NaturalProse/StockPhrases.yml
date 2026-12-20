@@ -1,0 +1,27 @@
+extends: existence
+message: "Tell 22 (stock phrase): say what changed, started or was revealed. '%s'"
+level: suggestion
+ignorecase: true
+tokens:
+  - divisor(?:es)? de águas
+  - pontapé inicial
+  - (?:trazer|trouxe|trouxeram|traz|vem|veio|vieram) à tona
+  - leque de (?:opções|possibilidades|oportunidades)
+  - luz no fim do túnel
+  - faca de dois gumes
+  - ponta do iceberg
+  - hora da verdade
+  - (?:sair|saiu|saímos) da zona de conforto
+  - (?:é aí|é aqui|onde) que a mágica acontece
+  - em última análise
+  - importância vital
+  - game[- ]changers?
+  - (?:is|stands as|serves as) a testament to
+  - tip of the iceberg
+  - double-edged sword
+  - paradigm shift
+  - light at the end of the tunnel
+  - move the needle
+  - (?:where|that's where) the magic happens
+  - a whole new world of
+  - out of (?:your|our|their|my) comfort zone

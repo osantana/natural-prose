@@ -2,7 +2,7 @@
 
 A Claude skill for writing and revising prose that a person will sign (blog posts, book chapters, newsletters, talks, long emails) without the tells of machine-generated text.
 
-It lists twenty-one patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English, and the patterns transfer to other languages.
+It lists twenty-three patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English, and the patterns transfer to other languages.
 
 Run it with `/natural-prose:natural-prose`, or ask Claude to make a text sound less like AI.
 

@@ -9,3 +9,9 @@ A disk held almost three times as much as a cartridge, and a game cost about hal
 Miyamoto has said it was meant to be the team's goodbye to the cartridge.
 
 Cabia quase três vezes mais que um cartucho.
+
+She left the room, slamming the door.
+
+We moved the cache to the edge. Latency fell from 180 ms to 40 ms.
+
+After the release, the team shipped every week instead of every month.
