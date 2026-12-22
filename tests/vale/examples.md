@@ -143,3 +143,19 @@ O sistema responde de forma eficiente.
 When it comes to performance, the system is fast.
 
 The system responds in an efficient manner.
+
+O texto precisa ser claro e objetivo.
+
+O bug ainda continua em produção.
+
+Há dois anos atrás o time migrou.
+
+Os planos para o futuro incluem o cache.
+
+The docs should be simple and straightforward.
+
+The end result is a faster build.
+
+Each and every request is logged.
+
+The job still remains in the queue.

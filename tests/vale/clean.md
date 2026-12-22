@@ -25,3 +25,17 @@ Ela realizou o sonho de morar no Japão.
 O deploy falhou em dezembro por um erro de configuração.
 
 Escreva de forma que o leitor entenda na primeira leitura.
+
+O texto precisa caber numa tela.
+
+O bug continua em produção.
+
+Há dois anos o time migrou.
+
+O plano para o trimestre inclui o cache.
+
+The build is fast and cheap.
+
+The result is a faster build.
+
+Every request is logged.

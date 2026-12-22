@@ -2,7 +2,7 @@
 
 A [Claude](https://claude.com) skill for writing and revising prose that a person will sign (blog posts, book chapters, newsletters, talks, video scripts, long emails) without the tells of machine-generated text.
 
-It lists twenty-five patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
+It lists twenty-six patterns that language models overuse, why each one reads as generated, and how to fix it by adding substance instead of rephrasing the tic. Examples are in pt-BR and English; the patterns transfer to other languages.
 
 ## Install
 
@@ -46,7 +46,7 @@ Vale is optional. Without it, Claude falls back to the grep list in `SKILL.md`, 
 - It finds patterns that span two sentences ("It's not X. It's Y.") and a "Because" at the start of a sentence, not only at the start of a line.
 - It matches accented words in any inflection, such as "endereçar" or "deletá-lo".
 - Each alert names the file, the line and the rule, with a level (`suggestion` or `warning`) that sets the noisier checks apart.
-- `make test` checks these rules against 73 examples. The grep list has no tests.
+- `make test` checks these rules against 81 examples. The grep list has no tests.
 
 The price is one more tool to install, and the YAML rules have to be kept in step with the grep list.
 
@@ -64,7 +64,7 @@ There are also prebuilt binaries for all three systems on the [releases page](ht
 
 For a script that will be read aloud, `tests/vale/voice.ini` runs the `NaturalProseVoice` style, which flags sentences longer than 25 words. Add `NaturalProseVoice` to `BasedOnStyles` to run it with the other rules.
 
-Neither covers everything. Tells 4, 5, 9, 13, 20 and 25 still need a careful read, and the rules for tells 17, 18, 19 and 23 catch only a few of their forms. Tell 15 is about the shape of a sentence, so a pattern only catches its most common outcome words. Treat every alert as a candidate, not a verdict.
+Neither covers everything. Tells 4, 5, 9, 13, 20 and 26 still need a careful read, and the rules for tells 17, 18, 19 and 23 catch only a few of their forms. Tell 15 is about the shape of a sentence, so a pattern only catches its most common outcome words. Treat every alert as a candidate, not a verdict.
 
 ## Contributing
 
