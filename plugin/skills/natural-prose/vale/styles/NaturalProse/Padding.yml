@@ -1,0 +1,19 @@
+extends: existence
+message: "Tell 24 (padding): cut the frame and keep the word. '%s'"
+level: suggestion
+ignorecase: true
+tokens:
+  - 'no que (?:diz respeito|tange|se refere) (?:a|ao|à|aos|às)'
+  - 'no âmbito d[eoa]s?'
+  - 'trata-se de'
+  - 'o fato de(?: que)?'
+  - 'de (?:forma|maneira|modo) (?:eficiente|eficaz|clara|rápida|simples|significativa|efetiva|adequada|direta|geral|consistente)'
+  - 'de (?:natureza|ordem|cunho|caráter) \p{L}+'
+  - 'no mês de'
+  - 'when it comes to'
+  - 'in terms of'
+  - 'in order to'
+  - 'with (?:regard|respect) to'
+  - 'in the context of'
+  - 'the fact that'
+  - 'in an? \w+ (?:manner|fashion)'

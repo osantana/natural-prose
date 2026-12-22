@@ -21,3 +21,7 @@ A equipe analisou os logs e corrigiu o bug.
 The analysis took two days, and we decided to ship on Friday.
 
 Ela realizou o sonho de morar no Japão.
+
+O deploy falhou em dezembro por um erro de configuração.
+
+Escreva de forma que o leitor entenda na primeira leitura.

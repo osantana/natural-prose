@@ -133,3 +133,13 @@ We need to make a decision about the release.
 Disponibilizamos uma nova funcionalidade.
 
 We utilize the cache to facilitate reads.
+
+No que diz respeito ao desempenho, o sistema melhorou.
+
+Trata-se de um sistema que responde rápido.
+
+O sistema responde de forma eficiente.
+
+When it comes to performance, the system is fast.
+
+The system responds in an efficient manner.
