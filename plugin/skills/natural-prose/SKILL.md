@@ -121,6 +121,13 @@ Em dashes (—) in pairs for asides and semicolons for joining clauses are the m
 
 Claims with no who, when or where. A language model has no experiences, so it generalizes. The author does have them. Fix: name the person, the project, the year, the number. "Two of the five people I onboarded last year asked me this in the first week."
 
+Two cousins of this tell work at the level of a single word:
+
+- **Praise adjectives:** "incrível", "poderoso", "inovador", "excepcional", "impressionante", "amazing", "powerful", "innovative", "remarkable", "cutting-edge". The adjective grades the thing instead of describing it, and the reader has to take the grade on trust. Fix: say what it does that earned the word. "O build caiu de dez minutos para dois" says more than "uma melhoria impressionante".
+- **Soft names for hard facts:** "período desafiador", "momento delicado", "jornada", "oportunidade de melhoria", "a challenging time", "a journey", "headwinds", "learnings". The euphemism keeps the reader from learning what happened. Fix: name it. "Perdemos dois clientes e cortamos três vagas" instead of "passamos por um período desafiador".
+
+Both need the facts behind them, and only the author has those (see step 5 of the workflow). Both are also ordinary words that good prose uses, so there is no rule or grep pattern for them: read for them.
+
 ### 14. Calques from English
 
 > pt-BR: "regenerada" (regenerated) for "gerada de novo", "endereçar um problema" (address) for "tratar", "suportar" (support) for "aceitar" or "dar suporte a", "assumir" (assume) for "supor", "eventualmente" (eventually) for "no fim" or "uma hora", "realizar" (realize) for "perceber", "aplicar para a vaga" (apply) for "se candidatar", "performar", "deletar", "customizar", "escalar o time" (scale), "em cima de" (on top of) for "sobre" or "além de", "legendário" (legendary) for "lendário"
