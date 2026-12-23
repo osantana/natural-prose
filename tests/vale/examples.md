@@ -197,3 +197,11 @@ Ela levantou sua mão na reunião.
 Enquanto desenvolvedor, eu prefiro testes.
 
 Ela é uma engenheira.
+
+Foi decidido que o time vai migrar.
+
+Recomenda-se fixar a versão.
+
+It was decided that the team would migrate.
+
+Mistakes were made during the rollout.

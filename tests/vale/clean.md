@@ -69,3 +69,11 @@ Enquanto o time dormia, o deploy terminou.
 Ela é uma engenheira que conheci em 2019.
 
 Ele levantou sua parte do dinheiro.
+
+O time de plataforma decidiu migrar em março.
+
+O servidor foi reiniciado às 3h.
+
+We recommend pinning the version.
+
+It was a long rollout.

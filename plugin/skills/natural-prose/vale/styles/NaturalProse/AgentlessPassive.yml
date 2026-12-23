@@ -1,0 +1,11 @@
+extends: existence
+message: "Tell 15 (passive with no agent): name who did it. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:foi|ficou|está|será) (?:decidido|definido|acordado|determinado|estabelecido|recomendado) que\b'
+  - '\b(?:decidiu|definiu|recomenda|recomendou|sugere|sugeriu)-se\b'
+  - '\b(?:é|foi) recomendável que\b'
+  - '\bit (?:was|has been|is|will be) (?:decided|determined|agreed|recommended|suggested) that\b'
+  - '\bmistakes were made\b'
