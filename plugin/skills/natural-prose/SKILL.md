@@ -230,6 +230,13 @@ Two words that say the same thing, joined by "and", or a word that repeats what 
 
 Any single tell above can appear in good writing. The signature of generated text is density: a contrast, a triad, a false epiphany, a calque and a hollow "honestly" in the same paragraph. When a paragraph has more than one, rewrite the paragraph rather than patching the items.
 
+Two signs of density work at the level of the whole text, with no tell in any single sentence:
+
+- **Uniform rhythm:** every sentence about the same length, every paragraph three or four sentences, each one opening with the subject. Read a page aloud: if it ticks like a metronome, it was assembled, not written. Fix: let the content set the length. A long sentence for the chain of causes, a short one for the fact that matters.
+- **One-sentence paragraphs used for punch:** a line alone after every block ("E isso muda tudo.", "That's the point."). Once in a long text it lands. Every few paragraphs, it is a tic. Fix: join the line to the paragraph it closes, or cut it if it only repeats that paragraph.
+
+Neither has a rule: read for them.
+
 ## What this skill is not
 
 It is not a style guide toward plainness. Long sentences, jokes, digressions, slang and strong opinions are fine when they are the author's. Cutting a tell should never cut the author's personality with it. When in doubt, keep the author's sentence and flag it instead of rewriting.
