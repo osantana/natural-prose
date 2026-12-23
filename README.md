@@ -46,7 +46,7 @@ Vale is optional. Without it, Claude falls back to the grep list in `SKILL.md`, 
 - It finds patterns that span two sentences ("It's not X. It's Y.") and a "Because" at the start of a sentence, not only at the start of a line.
 - It matches accented words in any inflection, such as "endereçar" or "deletá-lo".
 - Each alert names the file, the line and the rule, with a level (`suggestion` or `warning`) that sets the noisier checks apart.
-- `make test` checks these rules against 97 examples. The grep list has no tests.
+- `make test` checks these rules against 100 examples. The grep list has no tests.
 
 The price is one more tool to install, and the YAML rules have to be kept in step with the grep list.
 

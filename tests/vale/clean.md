@@ -59,3 +59,13 @@ Ela tirou o visto antes da viagem.
 The team aimed the camera at the stage.
 
 Caching cut the build from ten minutes to two.
+
+Ela levantou a mão na reunião.
+
+Como desenvolvedor, eu prefiro testes.
+
+Enquanto o time dormia, o deploy terminou.
+
+Ela é uma engenheira que conheci em 2019.
+
+Ele levantou sua parte do dinheiro.

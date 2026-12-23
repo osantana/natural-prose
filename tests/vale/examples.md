@@ -191,3 +191,9 @@ The cache aims to improve performance.
 This tool can help teams ship faster.
 
 In this post we will explore caching.
+
+Ela levantou sua mão na reunião.
+
+Enquanto desenvolvedor, eu prefiro testes.
+
+Ela é uma engenheira.

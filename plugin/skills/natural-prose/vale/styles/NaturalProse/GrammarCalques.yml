@@ -1,0 +1,9 @@
+extends: existence
+message: "Tell 14 (grammar calque from English): say it the way a native speaker would. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\b(?:levant|abr|fech|lav|cruz|balanç|cocç|esfreg|coç)\p{L}* (?:sua|seu|suas|seus|minha|meu|minhas|meus) (?:mãos?|braços?|olhos|cabeça|boca|pernas?|dentes|cabelos?)\b'
+  - '\benquanto (?:desenvolvedor|desenvolvedora|programador|programadora|engenheir[oa]|autor|autora|empresa|time|equipe|líder|gestor|gestora|profissional|usuári[oa]|comunidade|pai|mãe)\b'
+  - '\b(?:sou|é|era|foi|sendo) (?:um|uma) (?:desenvolvedor|desenvolvedora|programador|programadora|engenheir[oa]|médic[oa]|advogad[oa]|professor|professora|designer|jornalista|escritor|escritora)[.,;!?]'
