@@ -39,3 +39,11 @@ The build is fast and cheap.
 The result is a faster build.
 
 Every request is logged.
+
+O time adotou Rust depois de três incidentes de memória.
+
+Não é a primeira vez que o deploy falha.
+
+Four of the last ten audits found a leak like this.
+
+It is not a small team.

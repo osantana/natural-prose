@@ -159,3 +159,15 @@ The end result is a faster build.
 Each and every request is logged.
 
 The job still remains in the queue.
+
+Não é à toa que o time adotou Rust.
+
+O resultado não deixa de ser interessante.
+
+Não são poucos os casos de vazamento.
+
+It's no coincidence that the team picked Rust.
+
+Shipping it in a week was no small feat.
+
+Leaks like this are not uncommon.

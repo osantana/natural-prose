@@ -1,0 +1,14 @@
+extends: existence
+message: "Tell 1 (litotes): say the positive and back it. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\bnão é (?:à|a) toa\b'
+  - '\bnão (?:deixa|deixam|deixou|deixaria) de ser\b'
+  - '\bnão (?:é|foi|era|são) (?:pouca coisa|incomum|raro|rara|de se estranhar)\b'
+  - '\bnão (?:são|foram|eram) poucos\b'
+  - '\bnão (?:é|foi) por acaso\b'
+  - '\b(?:it''s|it is|it was|this is) no (?:coincidence|accident)\b'
+  - '\bno small (?:feat|part|amount|achievement)\b'
+  - '\bnot (?:uncommon|unusual|insignificant|inconsiderable|unlike|unreasonable)\b'
