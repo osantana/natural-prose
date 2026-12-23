@@ -171,3 +171,11 @@ It's no coincidence that the team picked Rust.
 Shipping it in a week was no small feat.
 
 Leaks like this are not uncommon.
+
+Como todos sabemos, testes evitam bugs.
+
+Não é segredo que o deploy é lento.
+
+As we all know, tests prevent bugs.
+
+Needless to say, the deploy is slow.

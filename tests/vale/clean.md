@@ -47,3 +47,7 @@ Não é a primeira vez que o deploy falha.
 Four of the last ten audits found a leak like this.
 
 It is not a small team.
+
+Metade dos incidentes do ano veio de configuração, segundo o postmortem de março.
+
+O segredo do deploy rápido é o cache.
