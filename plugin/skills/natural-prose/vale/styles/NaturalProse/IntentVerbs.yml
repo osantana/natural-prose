@@ -1,0 +1,15 @@
+extends: existence
+message: "Tell 10 (intent verb): say what it does, or just do it. '%s'"
+level: suggestion
+ignorecase: true
+nonword: true
+tokens:
+  - '\bvis(?:a|am|ava|avam) (?:a )?\p{L}+(?:ar|er|ir)\b'
+  - '\bbusca(?:m|va|vam)? (?:garantir|melhorar|oferecer|trazer|resolver|facilitar|promover|otimizar|proporcionar)\b'
+  - '\btem como (?:objetivo|propósito|finalidade|meta)\b'
+  - '\bpode(?:m)? ajudar a\b'
+  - '\bneste (?:artigo|post|texto|guia),? (?:vamos|iremos|veremos|você vai)\b'
+  - '\baims? to\b'
+  - '\bseeks? to\b'
+  - '\bcan help (?:you |teams |developers )?\w+'
+  - '\bin this (?:article|post|guide),? (?:we will|we''ll|I will|I''ll|you will|you''ll)\b'

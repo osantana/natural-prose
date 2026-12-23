@@ -179,3 +179,15 @@ Não é segredo que o deploy é lento.
 As we all know, tests prevent bugs.
 
 Needless to say, the deploy is slow.
+
+O cache visa melhorar o desempenho.
+
+O projeto tem como objetivo reduzir custos.
+
+Neste artigo vamos explorar o cache.
+
+The cache aims to improve performance.
+
+This tool can help teams ship faster.
+
+In this post we will explore caching.

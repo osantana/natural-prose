@@ -51,3 +51,11 @@ It is not a small team.
 Metade dos incidentes do ano veio de configuração, segundo o postmortem de março.
 
 O segredo do deploy rápido é o cache.
+
+O cache corta a latência de 180 ms para 40 ms.
+
+Ela tirou o visto antes da viagem.
+
+The team aimed the camera at the stage.
+
+Caching cut the build from ten minutes to two.
